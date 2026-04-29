@@ -35,20 +35,20 @@ class Mahasiswa {
 
 $data_mahasiswa = [
     new Mahasiswa("Qomari Auliyah", "F1D026001", 90, 95),
-    new Mahasiswa("Lee Sunbin", "F1D026002", 78, 85),
-    new Mahasiswa("Kim Junmyeon ", "F1D026003", 88, 92),
-    new Mahasiswa("Byun Baekhyun", "F1D026004", 85, 80),
-    new Mahasiswa("Park Chanyeol", "F1D026005", 82, 88),
-    new Mahasiswa("Do Kyungsoo", "F1D026006", 95, 90),
+    new Mahasiswa("Lee Sunbin", "F1D026002", 75, 80),
+    new Mahasiswa("Kim Junmyeon ", "F1D026003", 90, 96),
+    new Mahasiswa("Byun Baekhyun", "F1D026004", 85, 62),
+    new Mahasiswa("Park Chanyeol", "F1D026005", 95, 96),
+    new Mahasiswa("Do Kyungsoo", "F1D026006", 95, 88),
     new Mahasiswa("Kim Jongin", "F1D026007", 50, 55), 
-    new Mahasiswa("Kim Minseok", "F1D026009", 82, 85),
+    new Mahasiswa("Kim Minseok", "F1D026009", 90, 80),
     new Mahasiswa("Zhang Yixing", "F1D026010", 80, 82),
-    new Mahasiswa("Kim Jongdae", "F1D026011", 90, 85),
-    new Mahasiswa("Oh Sehun", "F1D026012", 55, 60), 
+    new Mahasiswa("Kim Jongdae", "F1D026011", 40, 85),
+    new Mahasiswa("Oh Sehun", "F1D026012", 50, 45), 
     new Mahasiswa("Lu Han", "F1D026013", 75, 78),
-    new Mahasiswa("Wu Yifan", "F1D026014", 70, 75),
+    new Mahasiswa("Wu Yifan", "F1D026014", 60, 75),
     new Mahasiswa("Kim Mingyu", "F1D026015", 85, 88),
-    new Mahasiswa("Hong Mingi", "F1D026016", 80, 85)
+    new Mahasiswa("Hong Mingi", "F1D026016", 75, 70)
 ];
 
 $total_na_kelas = 0;
